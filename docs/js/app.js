@@ -1,6 +1,7 @@
 import { loadCatalog } from "./catalog.js";
 import { initializePortfolio } from "./portfolio.js";
 import { renderCatalog, renderError, renderFilters } from "./render.js";
+import { observeScrollReveal } from "./scroll-reveal.js";
 
 const COLLECTIONS = [
   { name: "Photo Keepsakes", icon: "▧" },
@@ -21,6 +22,8 @@ const elements = {
   summary: document.querySelector("#results-summary"),
   catalog: document.querySelector("#catalog")
 };
+
+observeScrollReveal(document.querySelectorAll(".section-heading, .custom-inner"));
 
 const state = { items: [], activeCategory: "All", query: "", groupByCategory: true };
 

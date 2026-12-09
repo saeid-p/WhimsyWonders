@@ -3,6 +3,7 @@
     "id": "castle1",
     "title": "Layered Castle Wall Art",
     "category": "Wood Art & Wall Decor",
+    "groupId": "layered-castle",
     "image": "./images/arts/castle1.png",
     "alt": "Framed layered wood castle artwork displayed in a warm home interior."
   },
@@ -10,6 +11,7 @@
     "id": "castle2",
     "title": "Layered Castle Wall Art",
     "category": "Wood Art & Wall Decor",
+    "groupId": "layered-castle",
     "image": "./images/arts/castle2.jpeg",
     "alt": "A second layered wooden castle art concept."
   },
@@ -24,6 +26,7 @@
     "id": "mosaic-portrait1-1",
     "title": "Custom Wood Portrait",
     "category": "Photo Keepsakes",
+    "groupId": "wood-portrait-one",
     "image": "./images/arts/mosaic-portrait1-1.png",
     "alt": "A woman's portrait rendered as a wood mosaic from warm-toned pieces."
   },
@@ -31,6 +34,7 @@
     "id": "mosaic-portrait1-2",
     "title": "Custom Wood Portrait",
     "category": "Photo Keepsakes",
+    "groupId": "wood-portrait-one",
     "image": "./images/arts/mosaic-portrait1-2.jpeg",
     "alt": "A closer view of a portrait made from layered wood pieces."
   },
@@ -38,6 +42,7 @@
     "id": "mosaic-portrait1-process",
     "title": "Custom Wood Portrait",
     "category": "Photo Keepsakes",
+    "groupId": "wood-portrait-one",
     "image": "./images/arts/mosaic-portrait1-0.png",
     "alt": "Original portrait alongside its custom wood-art interpretation and detail views."
   },
@@ -45,6 +50,7 @@
     "id": "mosaic-portrait2-process",
     "title": "Custom Wood Portrait",
     "category": "Photo Keepsakes",
+    "groupId": "wood-portrait-two",
     "image": "./images/arts/mosaic-portrait2-0.png",
     "alt": "Family photo beside its custom laser-engraved wood portrait."
   },
@@ -52,6 +58,7 @@
     "id": "mosaic-portrait2-2",
     "title": "Custom Wood Portrait",
     "category": "Photo Keepsakes",
+    "groupId": "wood-portrait-two",
     "image": "./images/arts/mosaic-portrait2-2.jpeg",
     "alt": "A closer view of a second layered wood mosaic portrait."
   },
@@ -59,6 +66,7 @@
     "id": "frame1",
     "title": "Custom Engraved Photo Frame",
     "category": "Photo Keepsakes",
+    "groupId": "custom-engraved-frames",
     "image": "./images/picture-frame/frame1.png",
     "alt": "Framed laser-engraved portrait of an adult walking hand in hand with two children."
   },
@@ -66,6 +74,7 @@
     "id": "frame2",
     "title": "Custom Engraved Photo Frame",
     "category": "Photo Keepsakes",
+    "groupId": "custom-engraved-frames",
     "image": "./images/picture-frame/frame2.png",
     "alt": "Ornate layered wooden picture frame surrounding an engraved portrait of two people."
   },
@@ -73,6 +82,7 @@
     "id": "frame3",
     "title": "Custom Engraved Photo Frame",
     "category": "Photo Keepsakes",
+    "groupId": "custom-engraved-frames",
     "image": "./images/picture-frame/frame3.jpg",
     "alt": "Laser-engraved family portrait displayed in a dark wood picture frame."
   },
@@ -80,6 +90,7 @@
     "id": "frame4",
     "title": "Custom Engraved Photo Frame",
     "category": "Photo Keepsakes",
+    "groupId": "custom-engraved-frames",
     "image": "./images/picture-frame/frame4.png",
     "alt": "Custom engraved family portrait in a layered wooden frame."
   },
@@ -87,20 +98,23 @@
     "id": "frame5",
     "title": "Custom Engraved Photo Frame",
     "category": "Photo Keepsakes",
+    "groupId": "custom-engraved-frames",
     "image": "./images/picture-frame/frame5.png",
     "alt": "A family portrait transformed into a custom engraved wooden keepsake."
   },
   {
     "id": "mountain1",
-    "title": "Layered Mountain & Woodland Art",
+    "title": "Handmade Art",
     "category": "Wood Art & Wall Decor",
+    "groupId": "handmade-art",
     "image": "./images/arts/mountain1.png",
     "alt": "Layered wooden mountain landscape with forest, birds, clouds, and a hot-air balloon."
   },
   {
     "id": "mountain2",
-    "title": "Mountain Landscape Wall Art",
+    "title": "Handmade Art",
     "category": "Wood Art & Wall Decor",
+    "groupId": "handmade-art",
     "image": "./images/arts/mountain2.png",
     "alt": "A framed wood landscape with mountain peaks and layered forest details."
   },
@@ -108,6 +122,7 @@
     "id": "calligraphy1",
     "title": "Layered Calligraphy Wall Art",
     "category": "Cultural & Faith Art",
+    "groupId": "layered-calligraphy-one",
     "image": "./images/cultural/calligraphy1.jpeg",
     "alt": "Decorative Arabic calligraphy on a layered wooden wall piece."
   },
@@ -115,6 +130,7 @@
     "id": "calligraphy2",
     "title": "Layered Calligraphy Wall Art",
     "category": "Cultural & Faith Art",
+    "groupId": "layered-calligraphy-one",
     "image": "./images/cultural/calligraphy2.jpeg",
     "alt": "A second decorative Arabic calligraphy design in wood."
   },
@@ -122,6 +138,7 @@
     "id": "calligraphy3",
     "title": "Layered Calligraphy Wall Art",
     "category": "Cultural & Faith Art",
+    "groupId": "layered-calligraphy-two",
     "image": "./images/cultural/calligraphy3.png",
     "alt": "Arabic calligraphy presented as a custom layered wood artwork."
   },
@@ -129,6 +146,7 @@
     "id": "calligraphy4",
     "title": "Layered Calligraphy Wall Art",
     "category": "Cultural & Faith Art",
+    "groupId": "layered-calligraphy-two",
     "image": "./images/cultural/calligraphy4.jpeg",
     "alt": "A fourth calligraphy-inspired wooden wall art concept."
   },
@@ -141,59 +159,19 @@
   },
   {
     "id": "mandir1",
-    "title": "Illuminated Ganesha Wall Art",
+    "title": "Hindu Temple & Ganesha Wall Art",
     "category": "Cultural & Faith Art",
+    "groupId": "hindu-temple-and-ganesha",
     "image": "./images/cultural/mandir1.png",
     "alt": "Illuminated framed Ganesha wall art displayed indoors."
   },
   {
     "id": "mandir2",
-    "title": "Hindu Temple-Inspired Art",
+    "title": "Hindu Temple & Ganesha Wall Art",
     "category": "Cultural & Faith Art",
+    "groupId": "hindu-temple-and-ganesha",
     "image": "./images/cultural/mandir2.png",
     "alt": "Decorative wooden artwork inspired by a Hindu temple."
-  },
-  {
-    "id": "halloween-design1",
-    "title": "Halloween Wall Art",
-    "category": "Halloween & Seasonal",
-    "image": "./images/holloween/Design1-E.png",
-    "alt": "Layered Halloween wall art concept with a seasonal character."
-  },
-  {
-    "id": "halloween-design2",
-    "title": "Halloween Wall Art",
-    "category": "Halloween & Seasonal",
-    "image": "./images/holloween/Design2-E.png",
-    "alt": "A second colorful Halloween-themed layered wood design."
-  },
-  {
-    "id": "halloween-design3",
-    "title": "Halloween Wall Art",
-    "category": "Halloween & Seasonal",
-    "image": "./images/holloween/Design3-E.png",
-    "alt": "A third seasonal Halloween decor concept."
-  },
-  {
-    "id": "halloween-design4",
-    "title": "Halloween Wall Art",
-    "category": "Halloween & Seasonal",
-    "image": "./images/holloween/Design4-E.png",
-    "alt": "A fourth Halloween-themed wood decor concept."
-  },
-  {
-    "id": "halloween-design5",
-    "title": "Halloween Wall Art",
-    "category": "Halloween & Seasonal",
-    "image": "./images/holloween/Design5-E.png",
-    "alt": "A fifth seasonal Halloween design for home decor."
-  },
-  {
-    "id": "halloween-design6",
-    "title": "Halloween Wall Art",
-    "category": "Halloween & Seasonal",
-    "image": "./images/holloween/Design6-E.png",
-    "alt": "A sixth Halloween decor concept in layered wood."
   },
   {
     "id": "halloween-set1",
@@ -203,11 +181,61 @@
     "alt": "A coordinated group of Halloween signs and layered wall decorations."
   },
   {
+    "id": "halloween-design1",
+    "title": "Halloween Wall Art",
+    "category": "Halloween & Seasonal",
+    "groupId": "halloween-wall-art",
+    "image": "./images/holloween/Design1-E.png",
+    "alt": "Layered Halloween wall art concept with a seasonal character."
+  },
+  {
+    "id": "halloween-design2",
+    "title": "Halloween Wall Art",
+    "category": "Halloween & Seasonal",
+    "groupId": "halloween-wall-art",
+    "image": "./images/holloween/Design2-E.png",
+    "alt": "A second colorful Halloween-themed layered wood design."
+  },
+  {
+    "id": "halloween-design3",
+    "title": "Halloween Wall Art",
+    "category": "Halloween & Seasonal",
+    "groupId": "halloween-wall-art",
+    "image": "./images/holloween/Design3-E.png",
+    "alt": "A third seasonal Halloween decor concept."
+  },
+  {
+    "id": "halloween-design4",
+    "title": "Halloween Wall Art",
+    "category": "Halloween & Seasonal",
+    "groupId": "halloween-wall-art",
+    "image": "./images/holloween/Design4-E.png",
+    "alt": "A fourth Halloween-themed wood decor concept."
+  },
+  {
+    "id": "halloween-design5",
+    "title": "Halloween Wall Art",
+    "category": "Halloween & Seasonal",
+    "groupId": "halloween-wall-art",
+    "image": "./images/holloween/Design5-E.png",
+    "alt": "A fifth seasonal Halloween design for home decor."
+  },
+  {
+    "id": "halloween-design6",
+    "title": "Halloween Wall Art",
+    "category": "Halloween & Seasonal",
+    "groupId": "halloween-wall-art",
+    "image": "./images/holloween/Design6-E.png",
+    "alt": "A sixth Halloween decor concept in layered wood."
+  },
+  {
     "id": "halloween-promo-video",
     "title": "Halloween Collection Video",
     "category": "Halloween & Seasonal",
     "image": "./images/holloween/Design1-E.png",
-    "videoUrl": "./images/holloween/Promo-1.mp4",
+    "videoUrls": [
+      "./images/holloween/Promo-1.mp4"
+    ],
     "alt": "Preview image for a video showcasing the Halloween collection."
   },
   {
@@ -219,45 +247,50 @@
   },
   {
     "id": "merch2",
-    "title": "Branded Keychains",
+    "title": "Personalized Slate Keepsake",
     "category": "Custom Merchandise",
+    "groupId": "personalized-slate-keepsake",
     "image": "./images/merch/merch2.png",
-    "alt": "Wood and acrylic keychains with sample business logos."
+    "alt": "Engraved slate coaster with a personalized decorative design."
   },
   {
     "id": "merch3",
-    "title": "Anniversary Engraved Coasters",
+    "title": "Personalized Wooden Coasters",
     "category": "Custom Merchandise",
+    "groupId": "personalized-wooden-coasters",
     "image": "./images/merch/merch3.png",
     "alt": "Round wooden coasters personalized with anniversary designs and names."
   },
   {
     "id": "merch4",
-    "title": "Botanical Wooden Coasters",
+    "title": "Personalized Wooden Coasters",
     "category": "Custom Merchandise",
+    "groupId": "personalized-wooden-coasters",
     "image": "./images/merch/merch4.png",
     "alt": "Wooden drink coasters engraved with a set of flower designs."
   },
   {
     "id": "merch5",
-    "title": "Custom Merchandise",
+    "title": "Branded Keychains",
     "category": "Custom Merchandise",
+    "groupId": "branded-keychains",
     "image": "./images/merch/merch5.png",
-    "alt": "A custom merchandise project example from the studio."
+    "alt": "A group of wood and acrylic keychains with sample business logos."
   },
   {
     "id": "merch6",
-    "title": "Business Logo Keychains",
+    "title": "Branded Keychains",
     "category": "Custom Merchandise",
+    "groupId": "branded-keychains",
     "image": "./images/merch/merch6.png",
     "alt": "Wood and acrylic keychains personalized with different business logos."
   },
   {
     "id": "merch7",
-    "title": "Custom Merchandise",
+    "title": "Custom Wooden Key Holder",
     "category": "Custom Merchandise",
     "image": "./images/merch/merch7.jpg",
-    "alt": "A custom merchandise project example from the studio."
+    "alt": "Wall-mounted wooden key holder with a mountain design and several hooks."
   },
   {
     "id": "merch8",
@@ -268,10 +301,11 @@
   },
   {
     "id": "merch9",
-    "title": "Custom Merchandise",
+    "title": "Personalized Slate Keepsake",
     "category": "Custom Merchandise",
+    "groupId": "personalized-slate-keepsake",
     "image": "./images/merch/merch9.jpg",
-    "alt": "A custom merchandise project example from the studio."
+    "alt": "Engraved slate wedding keepsake with names, a date, and botanical decoration."
   },
   {
     "id": "merch10",
@@ -282,21 +316,23 @@
   },
   {
     "id": "merch11",
-    "title": "Custom Photo Tumbler",
+    "title": "Personalized Tumblers",
     "category": "Custom Merchandise",
+    "groupId": "personalized-tumblers",
     "image": "./images/merch/merch11.png",
     "alt": "Dark insulated tumbler with a custom illustrated portrait and name."
   },
   {
     "id": "merch12",
-    "title": "Engraved Pet Memorial Slate",
+    "title": "Personalized Tumblers",
     "category": "Custom Merchandise",
+    "groupId": "personalized-tumblers",
     "image": "./images/merch/merch12.jpg",
-    "alt": "A custom pet memorial message engraved on a dark slate plaque."
+    "alt": "A personalized tumbler featuring custom pet memorial artwork."
   },
   {
     "id": "namesign1",
-    "title": "Unicorn-Themed Name Sign",
+    "title": "Personalized Name Sign",
     "category": "Personalized Name Signs",
     "image": "./images/name-sign/namesign1.jpeg",
     "alt": "Colorful unicorn-themed personalized name sign displayed in a nursery."

@@ -3,7 +3,7 @@
 ## Project shape
 - This repository publishes a static site from `docs/` with GitHub Pages.
 - Keep the site client-only: HTML, CSS, JavaScript modules, JSON, and static assets. Do not add a server, API, build step, framework, or dependency unless explicitly requested.
-- Start page work in `docs/index.html`; it is the small page shell. Styles live in `docs/styles.css`, Etsy listings in `docs/items.json`, portfolio examples in `docs/portfolio.json`, and behavior is split into `docs/js/catalog.js`, `docs/js/portfolio.js`, `docs/js/render.js`, and `docs/js/app.js`.
+- Start page work in `docs/index.html`; it is the small page shell. Styles live in `docs/styles.css`, Etsy listings in `docs/items.json`, portfolio examples in `docs/portfolio.json`, and behavior is split into `docs/js/catalog.js`, `docs/js/portfolio.js`, `docs/js/scroll-reveal.js`, `docs/js/render.js`, and `docs/js/app.js`.
 - Read `docs/AGENTS.md` before changing anything in `docs/`.
 
 ## Efficient changes
