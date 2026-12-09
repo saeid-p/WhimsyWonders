@@ -14,8 +14,12 @@ export async function initializePortfolio() {
   const gallery = document.querySelector("#portfolio-grid");
   const lightbox = document.querySelector("#portfolio-lightbox");
   const lightboxImage = lightbox.querySelector(".portfolio-lightbox-image");
+  const lightboxVideo = lightbox.querySelector(".portfolio-lightbox-video");
+  const lightboxVideoSource = lightboxVideo.querySelector("source");
   const lightboxCaption = lightbox.querySelector(".portfolio-lightbox-caption");
   const closeButton = lightbox.querySelector(".portfolio-lightbox-close");
+  const previousButton = lightbox.querySelector(".portfolio-lightbox-previous");
+  const nextButton = lightbox.querySelector(".portfolio-lightbox-next");
 
   try {
     const response = await fetch(PORTFOLIO_URL);
@@ -37,10 +41,51 @@ export async function initializePortfolio() {
       if (!project.image.startsWith("./images/")) {
         throw new TypeError(`Portfolio project "${project.id}" must use a local image path.`);
       }
+      if (project.videoUrl !== undefined &&
+        (typeof project.videoUrl !== "string" || !project.videoUrl.startsWith("./images/"))) {
+        throw new TypeError(`Portfolio project "${project.id}" must use a local video path.`);
+      }
     });
 
     const categories = [...new Set(projects.map(({ category }) => category))];
     let activeCategory = null;
+    let currentProjects = [];
+    let activeProjectIndex = -1;
+
+    function showProject(index) {
+      const project = currentProjects[index];
+      activeProjectIndex = index;
+      lightboxCaption.textContent = project.title;
+      lightboxVideo.pause();
+
+      if (project.videoUrl) {
+        lightboxImage.hidden = true;
+        lightboxVideo.hidden = false;
+        lightboxVideo.setAttribute("aria-label", `Play video: ${project.title}`);
+        lightboxVideo.poster = project.image;
+        lightboxVideoSource.src = project.videoUrl;
+        lightboxVideo.load();
+      } else {
+        lightboxVideo.hidden = true;
+        lightboxVideo.removeAttribute("aria-label");
+        lightboxVideo.removeAttribute("poster");
+        lightboxVideoSource.removeAttribute("src");
+        lightboxVideo.load();
+        lightboxImage.hidden = false;
+        lightboxImage.src = project.image;
+        lightboxImage.alt = project.alt;
+      }
+    }
+
+    function navigateProject(direction) {
+      activeProjectIndex = (activeProjectIndex + direction + currentProjects.length) % currentProjects.length;
+      showProject(activeProjectIndex);
+    }
+
+    function openProject(index) {
+      showProject(index);
+      lightbox.showModal();
+    }
 
     function renderFilters() {
       filters.replaceChildren();
@@ -83,6 +128,7 @@ export async function initializePortfolio() {
       summary.textContent = activeCategory
         ? `Showing ${activeCategory.toLocaleLowerCase()} examples`
         : "Browse all portfolio examples, grouped by category";
+      currentProjects = groups.flatMap(([, groupProjects]) => groupProjects);
       gallery.replaceChildren();
 
       groups.forEach(([category, groupProjects], index) => {
@@ -104,7 +150,14 @@ export async function initializePortfolio() {
           const openButton = document.createElement("button");
           openButton.type = "button";
           openButton.className = "portfolio-image-button";
-          openButton.setAttribute("aria-label", `View larger image: ${project.title}`);
+          const isVideo = Boolean(project.videoUrl);
+          if (isVideo) {
+            openButton.classList.add("portfolio-video-button");
+          }
+          openButton.setAttribute(
+            "aria-label",
+            isVideo ? `Open video preview: ${project.title}` : `View larger image: ${project.title}`
+          );
 
           const image = document.createElement("img");
           image.className = "portfolio-image";
@@ -118,10 +171,7 @@ export async function initializePortfolio() {
           };
           openButton.append(image);
           openButton.addEventListener("click", () => {
-            lightboxImage.src = project.image;
-            lightboxImage.alt = project.alt;
-            lightboxCaption.textContent = project.title;
-            lightbox.showModal();
+            openProject(currentProjects.findIndex(({ id }) => id === project.id));
           });
 
           const caption = document.createElement("figcaption");
@@ -136,6 +186,17 @@ export async function initializePortfolio() {
     }
 
     closeButton.addEventListener("click", () => lightbox.close());
+    previousButton.addEventListener("click", () => navigateProject(-1));
+    nextButton.addEventListener("click", () => navigateProject(1));
+    lightbox.addEventListener("keydown", (event) => {
+      if (event.target === lightboxVideo && event.key.startsWith("Arrow")) {
+        return;
+      }
+      if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        event.preventDefault();
+        navigateProject(event.key === "ArrowLeft" ? -1 : 1);
+      }
+    });
     lightbox.addEventListener("click", (event) => {
       if (event.target === lightbox) {
         lightbox.close();
@@ -144,7 +205,15 @@ export async function initializePortfolio() {
     lightbox.addEventListener("close", () => {
       lightboxImage.removeAttribute("src");
       lightboxImage.alt = "";
+      lightboxImage.hidden = false;
+      lightboxVideo.pause();
+      lightboxVideo.hidden = true;
+      lightboxVideo.removeAttribute("aria-label");
+      lightboxVideo.removeAttribute("poster");
+      lightboxVideoSource.removeAttribute("src");
+      lightboxVideo.load();
       lightboxCaption.textContent = "";
+      activeProjectIndex = -1;
     });
 
     renderFilters();

@@ -203,6 +203,14 @@
     "alt": "A coordinated group of Halloween signs and layered wall decorations."
   },
   {
+    "id": "halloween-promo-video",
+    "title": "Halloween Collection Video",
+    "category": "Halloween & Seasonal",
+    "image": "./images/holloween/Design1-E.png",
+    "videoUrl": "./images/holloween/Promo-1.mp4",
+    "alt": "Preview image for a video showcasing the Halloween collection."
+  },
+  {
     "id": "merch1",
     "title": "Personalized Slate Coasters",
     "category": "Custom Merchandise",

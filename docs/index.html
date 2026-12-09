@@ -94,8 +94,15 @@
           </div>
           <dialog id="portfolio-lightbox" class="portfolio-lightbox" aria-labelledby="portfolio-lightbox-caption">
             <button class="portfolio-lightbox-close" type="button" aria-label="Close image preview">×</button>
+            <button class="portfolio-lightbox-nav portfolio-lightbox-previous" type="button" aria-label="Previous portfolio item" aria-keyshortcuts="ArrowLeft">‹</button>
             <img class="portfolio-lightbox-image" src="" alt="">
+            <video class="portfolio-lightbox-video" controls playsinline preload="metadata" hidden>
+              <source src="" type="video/mp4">
+              Your browser does not support video playback.
+            </video>
+            <button class="portfolio-lightbox-nav portfolio-lightbox-next" type="button" aria-label="Next portfolio item" aria-keyshortcuts="ArrowRight">›</button>
             <p id="portfolio-lightbox-caption" class="portfolio-lightbox-caption"></p>
+            <p class="portfolio-lightbox-hint">Use the Left and Right Arrow keys or navigation buttons to browse.</p>
           </dialog>
         </div>
       </section>
