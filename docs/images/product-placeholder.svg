@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#e6e9df"/>
+  <circle cx="400" cy="290" r="155" fill="none" stroke="#9eaf9d" stroke-width="2"/>
+  <circle cx="400" cy="290" r="137" fill="none" stroke="#9eaf9d" stroke-width="1"/>
+  <path d="M400 190v200M300 290h200M329 219l142 142m0-142L329 361" stroke="#b3a477" stroke-width="2"/>
+  <text x="400" y="475" fill="#355747" font-family="Georgia,serif" font-size="26" text-anchor="middle">Made with care</text>
+</svg>
