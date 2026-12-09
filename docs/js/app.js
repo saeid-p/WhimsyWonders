@@ -1,19 +1,18 @@
 import { loadCatalog } from "./catalog.js";
-import { renderCatalog, renderCollections, renderError, renderFilters } from "./render.js";
+import { renderCatalog, renderError, renderFilters } from "./render.js";
 
 const COLLECTIONS = [
-  { name: "Photo Keepsakes", icon: "▧", caption: "Engraved frames and wood art" },
-  { name: "Faith & Spiritual Art", icon: "✧", caption: "Meaningful faith-inspired designs" },
-  { name: "Personalized Name Signs", icon: "✎", caption: "Custom names and learning signs" },
-  { name: "Nursery Friends & Woodland", icon: "✿", caption: "Hand-painted animal characters" },
-  { name: "Dinosaur Adventures", icon: "✦", caption: "A prehistoric little world" },
-  { name: "Space & Sky Adventures", icon: "☾", caption: "Astronauts and sky explorers" },
-  { name: "Animal Piggy Banks", icon: "♡", caption: "Whimsical wooden banks" },
-  { name: "Dreamy Wall Accents", icon: "☼", caption: "Clouds, moons, stars, and more" }
+  { name: "Photo Keepsakes", icon: "▧" },
+  { name: "Faith & Spiritual Art", icon: "✧" },
+  { name: "Personalized Name Signs", icon: "✎" },
+  { name: "Nursery Friends & Woodland", icon: "✿" },
+  { name: "Dinosaur Adventures", icon: "✦" },
+  { name: "Space & Sky Adventures", icon: "☾" },
+  { name: "Animal Piggy Banks", icon: "♡" },
+  { name: "Dreamy Wall Accents", icon: "☼" }
 ];
 
 const elements = {
-  collections: document.querySelector("#collection-cards"),
   filters: document.querySelector("#category-filters"),
   search: document.querySelector("#search-input"),
   groupToggle: document.querySelector("#group-toggle"),
@@ -32,7 +31,6 @@ function updateView() {
     return matchesCategory && searchable.includes(query);
   });
 
-  renderCollections(elements.collections, COLLECTIONS, state.activeCategory, selectCategory);
   renderFilters(elements.filters, COLLECTIONS, state.activeCategory, selectCategory);
   renderCatalog(elements.catalog, elements.summary, visibleItems, state, COLLECTIONS.map(({ name }) => name));
 }

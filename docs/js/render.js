@@ -1,33 +1,3 @@
-export function renderCollections(mount, collections, activeCategory, onSelect) {
-  mount.replaceChildren();
-
-  collections.forEach((collection) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "collection-card";
-    button.setAttribute("aria-pressed", String(activeCategory === collection.name));
-    button.setAttribute("aria-label", `Show ${collection.name}`);
-
-    const top = document.createElement("span");
-    top.className = "collection-card-top";
-    const icon = document.createElement("span");
-    icon.className = "collection-icon";
-    icon.setAttribute("aria-hidden", "true");
-    icon.textContent = collection.icon;
-    top.append(icon);
-
-    const title = document.createElement("span");
-    title.className = "collection-title";
-    title.textContent = collection.name;
-    const caption = document.createElement("span");
-    caption.className = "collection-caption";
-    caption.textContent = collection.caption;
-    button.append(top, title, caption);
-    button.addEventListener("click", () => onSelect(collection.name));
-    mount.append(button);
-  });
-}
-
 export function renderFilters(mount, collections, activeCategory, onSelect) {
   mount.replaceChildren();
   const filters = [
