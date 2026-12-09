@@ -25,6 +25,7 @@
           </span>
         </a>
         <nav class="header-nav" aria-label="Main navigation">
+          <a href="#portfolio">Portfolio</a>
           <a href="#collections">Collections</a>
           <a href="#our-craft">Our approach</a>
           <a class="button button-dark button-small" href="https://whimsywondersteam.etsy.com" target="_blank" rel="noopener noreferrer">
@@ -71,6 +72,31 @@
           <p><span>01</span> Layered wooden art, painted by hand</p>
           <p><span>02</span> Personal names, colors, and themes</p>
           <p><span>03</span> Shop listings, photos, and checkout on Etsy</p>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio-section" aria-labelledby="portfolio-title">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">A peek at what we can create</p>
+              <h2 id="portfolio-title">Portfolio &amp; gallery</h2>
+            </div>
+            <p class="section-intro">Explore custom designs and project ideas from the studio. These examples are for inspiration—many are not listed in our Etsy shop.</p>
+          </div>
+          <div class="filter-panel portfolio-filter-panel">
+            <p class="filter-heading">Explore project ideas</p>
+            <nav id="portfolio-filters" class="filter-list" aria-label="Filter portfolio by category"></nav>
+          </div>
+          <p id="portfolio-summary" class="portfolio-summary" role="status" aria-live="polite">Loading portfolio ideas…</p>
+          <div id="portfolio-grid" class="portfolio-groups">
+            <p class="loading-message">Gathering portfolio images…</p>
+          </div>
+          <dialog id="portfolio-lightbox" class="portfolio-lightbox" aria-labelledby="portfolio-lightbox-caption">
+            <button class="portfolio-lightbox-close" type="button" aria-label="Close image preview">×</button>
+            <img class="portfolio-lightbox-image" src="" alt="">
+            <p id="portfolio-lightbox-caption" class="portfolio-lightbox-caption"></p>
+          </dialog>
         </div>
       </section>
 

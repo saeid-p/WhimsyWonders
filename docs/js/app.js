@@ -1,4 +1,5 @@
 import { loadCatalog } from "./catalog.js";
+import { initializePortfolio } from "./portfolio.js";
 import { renderCatalog, renderError, renderFilters } from "./render.js";
 
 const COLLECTIONS = [
@@ -22,6 +23,8 @@ const elements = {
 };
 
 const state = { items: [], activeCategory: "All", query: "", groupByCategory: true };
+
+initializePortfolio();
 
 function updateView() {
   const query = state.query.toLocaleLowerCase();
