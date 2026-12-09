@@ -1,13 +1,12 @@
-export function renderCollections(mount, collections, items, activeCategory, onSelect) {
+export function renderCollections(mount, collections, activeCategory, onSelect) {
   mount.replaceChildren();
 
   collections.forEach((collection) => {
-    const count = items.filter((item) => item.category === collection.name).length;
     const button = document.createElement("button");
     button.type = "button";
     button.className = "collection-card";
     button.setAttribute("aria-pressed", String(activeCategory === collection.name));
-    button.setAttribute("aria-label", `Show ${collection.name}, ${count} items`);
+    button.setAttribute("aria-label", `Show ${collection.name}`);
 
     const top = document.createElement("span");
     top.className = "collection-card-top";
@@ -15,10 +14,7 @@ export function renderCollections(mount, collections, items, activeCategory, onS
     icon.className = "collection-icon";
     icon.setAttribute("aria-hidden", "true");
     icon.textContent = collection.icon;
-    const total = document.createElement("span");
-    total.className = "collection-count";
-    total.textContent = `${String(count).padStart(2, "0")} ${count === 1 ? "PIECE" : "PIECES"}`;
-    top.append(icon, total);
+    top.append(icon);
 
     const title = document.createElement("span");
     title.className = "collection-title";
@@ -34,23 +30,30 @@ export function renderCollections(mount, collections, items, activeCategory, onS
 
 export function renderFilters(mount, collections, activeCategory, onSelect) {
   mount.replaceChildren();
-  const categories = ["All collections", ...collections.map((collection) => collection.name)];
+  const filters = [
+    { name: "All collections", icon: "✧", value: "All" },
+    ...collections.map((collection) => ({ ...collection, value: collection.name }))
+  ];
 
-  categories.forEach((category) => {
+  filters.forEach((filter) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "filter-button";
-    button.textContent = category;
-    button.setAttribute("aria-pressed", String(
-      category === "All collections" ? activeCategory === "All" : activeCategory === category
-    ));
-    button.addEventListener("click", () => onSelect(category === "All collections" ? "All" : category));
+    button.setAttribute("aria-pressed", String(activeCategory === filter.value));
+    const icon = document.createElement("span");
+    icon.className = "filter-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = filter.icon;
+    const label = document.createElement("span");
+    label.textContent = filter.name;
+    button.append(icon, label);
+    button.addEventListener("click", () => onSelect(filter.value));
     mount.append(button);
   });
 }
 
 export function renderCatalog(mount, summary, items, { groupByCategory, activeCategory }, categoryOrder) {
-  summary.textContent = `${items.length} ${items.length === 1 ? "piece" : "pieces"} in the showcase`;
+  summary.textContent = items.length ? "Explore the shop collection" : "No matching shop listings";
   mount.replaceChildren();
 
   if (items.length === 0) {
@@ -75,9 +78,7 @@ export function renderCatalog(mount, summary, items, { groupByCategory, activeCa
     heading.className = "catalog-group-heading";
     const title = document.createElement("h3");
     title.textContent = category;
-    const count = document.createElement("span");
-    count.textContent = `${groupItems.length} ${groupItems.length === 1 ? "piece" : "pieces"}`;
-    heading.append(title, count);
+    heading.append(title);
 
     const grid = document.createElement("div");
     grid.className = "item-grid";
@@ -127,16 +128,10 @@ function createItemCard(item) {
       media.src = "./images/product-placeholder.svg";
     };
   }
-  const imageLabel = document.createElement("span");
-  imageLabel.className = "item-image-label";
-  imageLabel.textContent = item.videoUrl ? "Etsy video" : "Etsy photo";
-  imageWrap.append(media, imageLabel);
+  imageWrap.append(media);
 
   const copy = document.createElement("div");
   copy.className = "item-copy";
-  const category = document.createElement("p");
-  category.className = "item-category";
-  category.textContent = item.category;
   const name = document.createElement("h4");
   name.textContent = item.name;
   const description = document.createElement("p");
@@ -147,12 +142,14 @@ function createItemCard(item) {
   link.href = item.shopUrl;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
-  link.textContent = `View on Etsy · ${item.price}`;
+  link.setAttribute("aria-label", `Shop ${item.name} now on Etsy`);
+  link.textContent = "Shop Now!";
   const arrow = document.createElement("span");
+  arrow.className = "item-link-arrow";
   arrow.setAttribute("aria-hidden", "true");
   arrow.textContent = "↗";
   link.append(arrow);
-  copy.append(category, name, description, link);
+  copy.append(name, description, link);
   article.append(imageWrap, copy);
   return article;
 }

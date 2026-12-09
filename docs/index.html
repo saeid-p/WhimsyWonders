@@ -3,10 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#fff9ef">
+    <meta name="theme-color" content="#fbf8f2">
     <meta name="description" content="Explore Whimsy Wonders Studio's handmade wooden nursery art, personalized signs, keepsakes, and whimsical room decor.">
     <title>Whimsy Wonders Studio — Handmade wooden art &amp; keepsakes</title>
-    <link rel="icon" href="./images/product-placeholder.svg" type="image/svg+xml">
+    <link rel="icon" href="./images/logo.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
     <script type="module" src="./js/app.js"></script>
   </head>
@@ -15,10 +18,10 @@
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="./" aria-label="Whimsy Wonders Studio home">
-          <span class="brand-mark" aria-hidden="true">W</span>
+          <img class="brand-logo" src="./images/logo.jpg" alt="Whimsy Wonders Studio">
           <span class="brand-copy">
-            <span class="brand-name">Whimsy Wonders Studio</span>
-            <span class="brand-note">Handmade goods, made personal</span>
+            <span class="brand-name">Handmade with wonder</span>
+            <span class="brand-note">WOODEN ART &amp; KEEPSAKES</span>
           </span>
         </a>
         <nav class="header-nav" aria-label="Main navigation">
@@ -56,7 +59,7 @@
           </figure>
           <figure class="hero-photo hero-photo-bottom">
             <img src="https://i.etsystatic.com/59544034/r/il/3ba7ae/8726639550/il_800x800.8726639550_fzxf.jpg" alt="Custom engraved wood photo frame">
-            <span class="photo-stamp">made<br>for you</span>
+            <span class="photo-stamp">Made<br>for You!</span>
           </figure>
           <span class="hero-sparkle sparkle-one" aria-hidden="true">✳</span>
           <span class="hero-sparkle sparkle-two" aria-hidden="true">✳</span>
@@ -98,9 +101,12 @@
             </button>
           </div>
         </div>
-        <nav id="category-filters" class="filter-list" aria-label="Filter by collection"></nav>
+        <div class="filter-panel">
+          <p class="filter-heading">Choose a collection</p>
+          <nav id="category-filters" class="filter-list" aria-label="Filter by collection"></nav>
+        </div>
         <p id="results-summary" class="results-summary" role="status" aria-live="polite"></p>
-        <p class="catalog-note">Prices shown are from the shop when this catalog was prepared. Etsy has the latest price, options, availability, shipping, photos, and videos.</p>
+        <p class="catalog-note">Visit Etsy for current prices, options, availability, shipping, and more listing photos or videos.</p>
         <div id="catalog" class="catalog-list">
           <p class="loading-message">Gathering the Etsy shop collection…</p>
         </div>
@@ -111,14 +117,13 @@
           <div class="custom-art" aria-hidden="true">
             <span class="custom-art-ring"></span>
             <span class="custom-art-star">✳</span>
-            <span class="custom-art-word">made<br>for you</span>
+            <span class="custom-art-word">Made<br>for You!</span>
           </div>
           <div class="custom-copy">
             <p class="eyebrow">A personal touch</p>
             <h2>Dreaming up a name sign or special theme? <em>Let’s make it yours.</em></h2>
             <p>Many pieces can be personalized with a name, colors, or a favorite theme. Visit the shop listing or contact the studio through Etsy to discuss your idea.</p>
-            <a class="button button-dark" href="https://www.etsy.com/shop/WhimsyWondersTeam" target="_blank" rel="noopener noreferrer">Ask through Etsy <span aria-hidden="true">↗</span></a>
-            <p class="custom-fineprint">This site is a static showcase. Etsy handles listing details, customer messages, and checkout.</p>
+            <a class="button button-dark" href="https://www.etsy.com/shop/WhimsyWondersTeam" target="_blank" rel="noopener noreferrer">Ask through Etsy <span aria-hidden="true">↗</span></a>            
           </div>
         </div>
       </section>
@@ -127,7 +132,7 @@
     <footer class="site-footer">
       <div class="page-width footer-inner">
         <a class="brand footer-brand" href="./">
-          <span class="brand-mark" aria-hidden="true">W</span>
+          <img class="brand-logo" src="./images/logo.jpg" alt="">
           <span class="brand-copy">
             <span class="brand-name">Whimsy Wonders Studio</span>
             <span class="brand-note">Made by hand, with heart.</span>
@@ -136,7 +141,7 @@
         <p>Thoughtful pieces for the spaces and stories you love.</p>
         <a class="footer-shop-link" href="https://www.etsy.com/shop/WhimsyWondersTeam" target="_blank" rel="noopener noreferrer">Find us on Etsy ↗</a>
       </div>
-      <div class="page-width footer-bottom"><span>© Whimsy Wonders Studio</span><span>Static showcase · Listings and checkout on Etsy</span></div>
+      <div class="page-width footer-bottom"><span>© Whimsy Wonders Studio</span><span>All rights reserved. All designs are original and exclusive to Whimsy Wonders Studio.</span></div>
     </footer>
   </body>
 </html>

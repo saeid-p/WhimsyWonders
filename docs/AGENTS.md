@@ -1,7 +1,7 @@
 # Static showcase guide
 
 ## File map
-- `index.html`: semantic page sections, metadata, and links to local assets only.
+- `index.html`: semantic page sections, metadata, and local font/style/script references.
 - `styles.css`: all layout, responsive rules, typography, and interaction states.
 - `items.json`: the single source of truth for gallery products and portfolio concepts.
 - `js/catalog.js`: fetches and validates the JSON catalog.
@@ -10,7 +10,7 @@
 - `images/`: static fallback or locally maintained artwork.
 
 ## Catalog records
-Each record represents a currently listed Etsy item and uses `id`, `name`, `listingTitle`, `category`, `description`, `price`, `image`, `alt`, `shopUrl`, and `tags`; `videoUrl` is optional. Reference Etsy-hosted image/video URLs directly—do not copy media into this repository. `shopUrl` must link to the matching listing, never a placeholder. Prices are snapshots and the Etsy listing remains authoritative for current price, options, availability, shipping, and media. Do not invent reviews or product claims. Keep faith-related designs accurately named and respectful.
+Each record represents a currently listed Etsy item and uses `id`, `name`, `listingTitle`, `category`, `description`, `price`, `image`, `alt`, `shopUrl`, and `tags`; `videoUrl` is optional. Reference Etsy-hosted image/video URLs directly—do not copy media into this repository. `shopUrl` must link to the matching listing, never a placeholder. The Etsy listing remains authoritative for current price, options, availability, shipping, and media. Do not invent reviews or product claims. Keep faith-related designs accurately named and respectful.
 
 ## Constraints and checks
 - GitHub Pages serves this directory as static files. Use relative asset/fetch paths for local files and direct external URLs for Etsy-hosted listing media. Keep client-side only: no API endpoints, secrets, customer uploads, or server-dependent features.
