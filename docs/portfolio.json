@@ -14,14 +14,7 @@
     "groupId": "layered-castle",
     "image": "./images/arts/castle2.jpeg",
     "alt": "A second layered wooden castle art concept."
-  },
-  {
-    "id": "eagle1",
-    "title": "Layered Eagle Wall Art",
-    "category": "Wood Art & Wall Decor",
-    "image": "./images/arts/eagle1.jpeg",
-    "alt": "Framed wooden eagle artwork assembled from contrasting wood layers."
-  },
+  },  
   {
     "id": "mosaic-portrait1-process",
     "title": "Custom Wood Portrait",
@@ -37,6 +30,13 @@
     "groupId": "wood-portrait-one",
     "image": "./images/arts/mosaic-portrait1-1.png",
     "alt": "A woman's portrait rendered as a wood mosaic from warm-toned pieces."
+  },
+  {
+    "id": "eagle1",
+    "title": "Layered Eagle Wall Art",
+    "category": "Wood Art & Wall Decor",
+    "image": "./images/arts/eagle1.jpeg",
+    "alt": "Framed wooden eagle artwork assembled from contrasting wood layers."
   },
   {
     "id": "mosaic-portrait1-2",
@@ -149,14 +149,7 @@
     "groupId": "layered-calligraphy-two",
     "image": "./images/cultural/calligraphy4.jpeg",
     "alt": "A fourth calligraphy-inspired wooden wall art concept."
-  },
-  {
-    "id": "iran1",
-    "title": "Iranian Cultural Art",
-    "category": "Cultural & Faith Art",
-    "image": "./images/cultural/iran1.jpg",
-    "alt": "Decorative wooden artwork inspired by Iranian culture."
-  },
+  },  
   {
     "id": "mandir1",
     "title": "Hindu Temple & Ganesha Wall Art",
