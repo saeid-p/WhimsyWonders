@@ -23,6 +23,14 @@
     "alt": "Framed wooden eagle artwork assembled from contrasting wood layers."
   },
   {
+    "id": "mosaic-portrait1-process",
+    "title": "Custom Wood Portrait",
+    "category": "Photo Keepsakes",
+    "groupId": "wood-portrait-one",
+    "image": "./images/arts/mosaic-portrait1-0.png",
+    "alt": "Original portrait alongside its custom wood-art interpretation and detail views."
+  },
+  {
     "id": "mosaic-portrait1-1",
     "title": "Custom Wood Portrait",
     "category": "Photo Keepsakes",
@@ -37,14 +45,6 @@
     "groupId": "wood-portrait-one",
     "image": "./images/arts/mosaic-portrait1-2.jpeg",
     "alt": "A closer view of a portrait made from layered wood pieces."
-  },
-  {
-    "id": "mosaic-portrait1-process",
-    "title": "Custom Wood Portrait",
-    "category": "Photo Keepsakes",
-    "groupId": "wood-portrait-one",
-    "image": "./images/arts/mosaic-portrait1-0.png",
-    "alt": "Original portrait alongside its custom wood-art interpretation and detail views."
   },
   {
     "id": "mosaic-portrait2-process",
@@ -63,14 +63,6 @@
     "alt": "A closer view of a second layered wood mosaic portrait."
   },
   {
-    "id": "frame1",
-    "title": "Custom Engraved Photo Frame",
-    "category": "Photo Keepsakes",
-    "groupId": "custom-engraved-frames",
-    "image": "./images/picture-frame/frame1.png",
-    "alt": "Framed laser-engraved portrait of an adult walking hand in hand with two children."
-  },
-  {
     "id": "frame2",
     "title": "Custom Engraved Photo Frame",
     "category": "Photo Keepsakes",
@@ -78,6 +70,14 @@
     "image": "./images/picture-frame/frame2.png",
     "alt": "Ornate layered wooden picture frame surrounding an engraved portrait of two people."
   },
+  {
+    "id": "frame1",
+    "title": "Custom Engraved Photo Frame",
+    "category": "Photo Keepsakes",
+    "groupId": "custom-engraved-frames",
+    "image": "./images/picture-frame/frame1.png",
+    "alt": "Framed laser-engraved portrait of an adult walking hand in hand with two children."
+  },  
   {
     "id": "frame3",
     "title": "Custom Engraved Photo Frame",
@@ -233,15 +233,30 @@
     "title": "Halloween Collection Video",
     "category": "Halloween & Seasonal",
     "image": "./images/holloween/Design1-E.png",
-    "videoUrls": [
-      "./images/holloween/Promo-1.mp4"
-    ],
+    "videoUrls": ["./images/holloween/Promo-1.mp4"],
     "alt": "Preview image for a video showcasing the Halloween collection."
+  },
+  {
+    "id": "merch11",
+    "title": "Personalized Tumblers",
+    "category": "Custom Merchandise",
+    "groupId": "personalized-tumblers",
+    "image": "./images/merch/merch11.png",
+    "alt": "Dark insulated tumbler with a custom illustrated portrait and name."
+  },
+  {
+    "id": "merch12",
+    "title": "Personalized Tumblers",
+    "category": "Custom Merchandise",
+    "groupId": "personalized-tumblers",
+    "image": "./images/merch/merch12.jpg",
+    "alt": "A personalized tumbler featuring custom pet memorial artwork."
   },
   {
     "id": "merch1",
     "title": "Personalized Slate Coasters",
     "category": "Custom Merchandise",
+    "groupId": "personalized-slate-coasters",
     "image": "./images/merch/merch1.jpg",
     "alt": "Slate coaster set engraved with custom messages and a name."
   },
@@ -249,7 +264,7 @@
     "id": "merch2",
     "title": "Personalized Slate Keepsake",
     "category": "Custom Merchandise",
-    "groupId": "personalized-slate-keepsake",
+    "groupId": "personalized-slate-coasters",
     "image": "./images/merch/merch2.png",
     "alt": "Engraved slate coaster with a personalized decorative design."
   },
@@ -297,6 +312,7 @@
     "title": "Personalized Keepsake",
     "category": "Custom Merchandise",
     "image": "./images/merch/merch8.jpg",
+    "groupId": "personalized-slate-keepsake",
     "alt": "A personalized keepsake project example from the studio."
   },
   {
@@ -313,23 +329,7 @@
     "category": "Custom Merchandise",
     "image": "./images/merch/merch10.jpeg",
     "alt": "Custom branded sign and coordinated event merchandise on a display table."
-  },
-  {
-    "id": "merch11",
-    "title": "Personalized Tumblers",
-    "category": "Custom Merchandise",
-    "groupId": "personalized-tumblers",
-    "image": "./images/merch/merch11.png",
-    "alt": "Dark insulated tumbler with a custom illustrated portrait and name."
-  },
-  {
-    "id": "merch12",
-    "title": "Personalized Tumblers",
-    "category": "Custom Merchandise",
-    "groupId": "personalized-tumblers",
-    "image": "./images/merch/merch12.jpg",
-    "alt": "A personalized tumbler featuring custom pet memorial artwork."
-  },
+  },  
   {
     "id": "namesign1",
     "title": "Personalized Name Sign",
