@@ -1,4 +1,5 @@
 import { loadCatalog } from "./catalog.js";
+import { renderHeroCarousel } from "./hero-carousel.js";
 import { initializePortfolio } from "./portfolio.js";
 import { renderCatalog, renderError, renderFilters } from "./render.js";
 import { observeScrollReveal } from "./scroll-reveal.js";
@@ -60,7 +61,11 @@ elements.groupToggle.addEventListener("click", () => {
 
 try {
   state.items = await loadCatalog();
+  renderHeroCarousel(document.querySelector("#hero-carousel"), state.items);
   updateView();
 } catch (error) {
+  const heroStatus = document.querySelector("#hero-carousel .hero-carousel-status");
+  heroStatus.textContent = "Featured pieces couldn’t be loaded. Explore the collections below.";
+  heroStatus.classList.add("is-error");
   renderError(elements.catalog, elements.summary, error);
 }
